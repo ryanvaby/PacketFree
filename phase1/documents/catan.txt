@@ -1,0 +1,25 @@
+CATAN OFFICIAL RULES (condensed)
+
+Players: 3 to 4 players in the base game. The 5-6 player extension is required for larger games.
+
+Victory: The first player to reach 10 victory points on their own turn wins immediately.
+
+Setup placement: Each player places two settlements and two roads. The second settlement must be placed in reverse player order, and each player collects one resource card for each terrain hex adjacent to their second settlement.
+
+Resource production: At the start of each player's turn, after rolling two dice, every terrain hex with a number token matching the dice total produces one resource for every settlement (1 card) or city (2 cards) adjacent to it. Hexes blocked by the robber produce no resources.
+
+Rolling a 7: When a 7 is rolled, no resources are produced. Every player with more than 7 resource cards must discard half of their hand, rounded down. The player who rolled then moves the robber to any other hex and steals one random resource card from a player with a settlement or city adjacent to that hex.
+
+Building costs:
+- Road: 1 brick + 1 lumber
+- Settlement: 1 brick + 1 lumber + 1 wool + 1 grain
+- City: 3 ore + 2 grain (upgrades an existing settlement)
+- Development card: 1 ore + 1 wool + 1 grain
+
+Settlement placement rule (distance rule): A new settlement must be placed at an intersection that is at least two roads away from any other settlement or city.
+
+Longest Road: A player who builds a continuous road of at least 5 segments earns the Longest Road card, worth 2 victory points. It passes to any other player who later builds a strictly longer continuous road.
+
+Largest Army: A player who plays at least 3 Knight development cards earns the Largest Army card, worth 2 victory points. It passes to any other player who later plays strictly more Knight cards.
+
+Trading: On their turn, a player may trade resources with other players or with the bank. The bank rate is 4:1 unless the player has access to a harbor, which gives 3:1 (generic harbor) or 2:1 (specific resource harbor).

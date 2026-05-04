@@ -1,0 +1,24 @@
+UNO OFFICIAL RULES (condensed)
+
+Players: 2 to 10 players.
+
+Deck: 108 cards, consisting of 25 cards in each of four colors (red, yellow, green, blue) and 8 Wild cards. Each color has one 0, two each of 1-9, two Skips, two Reverses, and two Draw Twos. There are four Wild cards and four Wild Draw Four cards.
+
+Setup: Each player is dealt 7 cards. The remaining cards form the Draw Pile, and the top card is turned over to start the Discard Pile.
+
+Object: Be the first player to score 500 points by emptying your hand and being awarded points for cards remaining in opponents' hands.
+
+Play: A player must match the top card of the Discard Pile by either color, number, or symbol, or play a Wild card. If they cannot play, they draw one card from the Draw Pile. If that card is playable, they may play it immediately; otherwise play passes to the next player.
+
+Action cards:
+- Skip: The next player loses their turn.
+- Reverse: The direction of play is reversed.
+- Draw Two: The next player draws 2 cards and loses their turn.
+- Wild: The player chooses the color of play to continue.
+- Wild Draw Four: The player chooses the color and the next player draws 4 cards and loses their turn. This card may only be played if the player has no card matching the current color in their hand.
+
+Calling "UNO": When a player has only one card left, they must call out "UNO" before their next-to-last card touches the Discard Pile. If they fail to do so and are caught by another player before the next player begins their turn, they must draw 2 cards as a penalty.
+
+Stacking Draw cards: According to official Mattel rules, Draw Two and Wild Draw Four cards CANNOT be stacked. The targeted player must draw the cards and lose their turn. Stacking is a popular house rule but is not part of the official rules.
+
+Scoring: When a player goes out, they collect points based on cards remaining in opponents' hands: number cards score their face value, Skip/Reverse/Draw Two score 20 points each, and Wild and Wild Draw Four score 50 points each.

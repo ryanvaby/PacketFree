@@ -1,0 +1,21 @@
+MONOPOLY OFFICIAL RULES (condensed)
+
+Players: 2 to 8 players.
+
+Starting money: Each player begins with $1,500, distributed as follows: two $500s, four $100s, one $50, one $20, two $10s, one $5, and five $1s.
+
+Passing GO: Each time a player's token lands on or passes over GO, the Banker pays that player $200 in salary.
+
+Jail: A player goes to Jail when their token lands on the space marked "Go to Jail", when they draw a card marked "Go to Jail", or when they roll doubles three times in a row. A jailed player can get out by (1) paying a $50 fine before rolling, (2) using a "Get Out of Jail Free" card, or (3) rolling doubles on any of their next three turns. If the player has not rolled doubles by the third turn in Jail, they must pay the $50 fine and then move according to that roll.
+
+Free Parking: Landing on Free Parking is not connected to any reward in the official rules. The player simply rests on the space until their next turn. House rules that award accumulated taxes are not part of the official Hasbro rules.
+
+Houses and Hotels: A player may buy houses only after owning all properties of a color group. Houses must be built evenly: a player cannot build a second house on a property until they have one house on every property of that color group. A hotel may be purchased once a player has four houses on every property of a color group; the four houses are returned to the bank in exchange for the hotel.
+
+Auctions: When a player lands on an unowned property and chooses not to buy it at the printed price, the property must be auctioned by the Banker to the highest bidder, starting at any price.
+
+Income Tax: Landing on Income Tax requires the player to pay $200.
+
+Luxury Tax: Landing on Luxury Tax requires the player to pay $100.
+
+Bankruptcy: A player who owes more than they can pay, either to another player or to the Bank, is declared bankrupt and is out of the game. The last remaining solvent player wins.
